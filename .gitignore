@@ -1,2 +1,4 @@
 scratch.md
 posts/
+.ruff_cache/
+__pycache__/
