@@ -8,9 +8,11 @@
 
 ## [CS2680 Modern AI Systems: Agents and System Optimizations](https://cs2680.seas.harvard.edu/)
 
-## [CS336: Language Modeling from Scratch](https://cs336.stanford.edu/)
 
 ## [CS 329X: Human-Centered LLMs](https://web.stanford.edu/class/cs329x/)
+
+## [CS336: Language Modeling from Scratch](https://cs336.stanford.edu/)
+
 
 ## Top-Ranked US Universities for AI & Computer Science
 
