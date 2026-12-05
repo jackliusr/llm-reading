@@ -43,6 +43,7 @@ harness engineering: self-improvement, self-evolving,  domain specific for a tar
 |[Meta-Harness: End-to-End Optimization of Model Harnesses](https://arxiv.org/abs/2603.28052)|2026-03-30|
 |[Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](https://arxiv.org/html/2510.04618v3)|2026-03-29|
 |[Recursive Language Models Meet Uncertainty: The Surprising Effectiveness of Self-Reflective Program Search for Long Context](https://arxiv.org/html/2603.15653v1)|2026-03-07|
+|[Learning Next Action Predictors from Human-Computer Interaction](https://arxiv.org/abs/2603.05923)|2026-03-06|
 |[From Tool Orchestration to Code Execution: A Study of MCP Design Choices](https://arxiv.org/html/2602.15945v1)|2026-02-17|
 |[LLM-based Multi-Agent Blackboard System for Information Discovery in Data Science](https://arxiv.org/html/2510.01285v2)|31 Jan 2026|
 |[The Orchestration of Multi-Agent Systems: Architectures, Protocols, and Enterprise Adoption](https://arxiv.org/html/2601.13671v1)|2026-01-20|
