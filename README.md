@@ -21,6 +21,7 @@ harness engineering: self-improvement, self-evolving,  domain specific for a tar
 |[Self-Evolving Coding Agents](https://arxiv.org/html/2608.03392v4)|2026-09-24|
 |[Breaking the Environment Wall: Evolving LLM Agent Environments for Recursive Self-Improvement](https://arxiv.org/html/2609.29773v1)|2026-09-24|
 |[The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement](https://arxiv.org/html/2609.11873v3)|2026-09-22|
+|[Recursive self-improvement of AI research agents](https://arxiv.org/html/2609.26457v1)|2026-09-22|
 |[RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](https://arxiv.org/html/2609.24972v1)|2026-09-21|
 |[Self Improvement via Fast Tree-search](https://arxiv.org/abs/2609.19526)|2026-09-17|
 |[Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops](https://arxiv.org/abs/2607.07663)|6 Sep 2026|
