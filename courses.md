@@ -14,6 +14,44 @@
 ## [CS336: Language Modeling from Scratch](https://cs336.stanford.edu/)
 
 
+
+## [Executive Certificate in AI-Led Enterprise Transformation (Classroom and Synchronous E-Learning)](https://www.ntu.edu.sg/pace/for-individuals/professional-certificates/executive-certificate-in-ai-led-enterprise-transformation)
+
+## [Custom Generative AI Systems for Enterprises](https://www.iss.nus.edu.sg/executive-education/course/detail/custom-generative-ai-systems-for---enterprises/artificial-intelligence)
+
+## [Master of Science in Enterprise Artificial Intelligence (Enterprise AI)](https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-enterprise-artificial-intelligence)
+
+1) Strategy, Leadership & Transformation (7.5 AUs)
+
+
+    1. AI-Automation and Application in Enterprise (3 AUs)
+    1. Leading AI-driven Innovation and Transformation (3 AUs)
+    1. Emerging AI Technologies (1.5 AUs)
+
+2) Data, Analytics & Intelligence (7.5 AUs)
+
+
+    1. Contemporary Data Architecture, Management and Governance (3 AUs)
+    1. Enterprise AI and Analytics (3 AUs)
+    1. Multi-modal AI and Emerging Use Cases (1.5 AUs)
+
+3) Platforms, Tools & Implementation (7.5 AUs)
+
+
+    1. Generative AI and Agentic AI (3 AUs)
+    1. AI Ecosystems: Platforms, Integration, and Tools (1.5 AUs)
+    1. Agile AI Product Development (3 AUs)
+
+4) Ethics, Governance & Responsible AI (4.5 AUs)
+
+
+    1. Responsible AI and Governance (3 AUs)
+    1. AI-Driven Cybersecurity: Safeguarding the Intelligent Enterprise (1.5 AUs)
+
+5) AI Transformation Capstone (3 AUs)
+
+
+
 ## Top-Ranked US Universities for AI & Computer Science
 
 1. Carnegie Mellon University (CMU) — Pittsburgh, PA (Frequently #1 for AI and specialized graduate programs like ML and robotics)
