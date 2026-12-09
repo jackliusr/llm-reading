@@ -13,6 +13,7 @@ harness engineering: self-improvement, self-evolving,  domain specific for a tar
 |  Survey |   Date |
 | ---     | ----    |
 |[Letting Models Manage Their Own Context: Where We Stand](https://arxiv.org/abs/2611.34147)|2026-11-25|
+|[Task-Specific Agent Memory For Continual Learning](https://arxiv.org/abs/2609.29144)|2026-11-20|
 |[One Frozen Simulator Is Not Enough: Simulator Collapse in Multi-Agent RL](https://arxiv.org/html/2608.12253v3)|17 Nov 2026|
 |[EvoSafeHarness: Evolving Model- and Domain-Specific Harnesses for Securing Agents](https://arxiv.org/html/2609.05903v2)|2026-10-14|
 |[Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems](https://arxiv.org/abs/2604.14228)|2026-10-10|
