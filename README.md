@@ -15,6 +15,7 @@ harness engineering: self-improvement, self-evolving,  domain specific for a tar
 |[Letting Models Manage Their Own Context: Where We Stand](https://arxiv.org/abs/2611.34147)|2026-11-25|
 |[Task-Specific Agent Memory For Continual Learning](https://arxiv.org/abs/2609.29144)|2026-11-20|
 |[One Frozen Simulator Is Not Enough: Simulator Collapse in Multi-Agent RL](https://arxiv.org/html/2608.12253v3)|17 Nov 2026|
+|[AlgoPilot: Cross-Paradigm Reasoning in Language Models via Strategy Selection and Guidance](https://arxiv.org/html/2611.04079)|2026-11-02|
 |[EvoSafeHarness: Evolving Model- and Domain-Specific Harnesses for Securing Agents](https://arxiv.org/html/2609.05903v2)|2026-10-14|
 |[Dive into Claude Code: The Design Space of Today's and Future AI Agent Systems](https://arxiv.org/abs/2604.14228)|2026-10-10|
 |[[GitSwarm: Decentralized Compounding Inference](https://arxiv.org/html/2610.04862v1)]|04 Oct 2026|
@@ -57,6 +58,7 @@ harness engineering: self-improvement, self-evolving,  domain specific for a tar
 |[A Comprehensive Survey of Self-Evolving AI Agents: A New Paradigm Bridging Foundation Models and Lifelong Agentic Systems](https://arxiv.org/abs/2508.07407)|2025-08-31|
 |[A Survey on AgentOps: Categorization, Challenges, and Future Directions](https://arxiv.org/html/2508.02121v1)|2025-08-04|
 |[Towards Agentic RAG with Deep Reasoning:A Survey of RAG-Reasoning Systems in LLMs](https://arxiv.org/pdf/2507.09477) |2025-07-16|
+|[AI Safety in Generative AI Large Language Models: A Survey](https://arxiv.org/html/2407.18369v1)|2024-07-06|
 | [Retrieval-Augmented Generation for Large Language Models: A Survey](https://arxiv.org/html/2312.10997v5) |2024-03-27|
 | [Agent Design Pattern Catalogue: A Collection of Architectural Patterns for Foundation Model based Agents](https://arxiv.org/abs/2405.10467) | 2024-11-06 |
 |[Knowledge Conflicts for LLMs: A Survey](https://arxiv.org/html/2403.08319v2)|2024-06-22|
