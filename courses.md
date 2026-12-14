@@ -13,7 +13,28 @@
 
 ## [CS336: Language Modeling from Scratch](https://cs336.stanford.edu/)
 
+## [AI Risk Management and Governance for Risk and Control Functions](https://www.aidf.nus.edu.sg/digital-finance-academy/ai-risk-management-and-governance-for-risk-and-control-functions/)
 
+1. Understand AI risks and ethical frameworks in financial services.
+1. Strengthen organisational and use-case risk management.
+1. Apply governance controls across the AI lifecycle.
+
+
+
+
+Detailed: 
+
+1. Illustrate the fundamentals of AI risks and Ethical AI frameworks in the context of financial services governance
+
+1. Adopt organisational-level risk management frameworks to incorporate AI-specific risks and controls
+
+1. Examine the role of custodians in identifying, escalating, and managing AI-specific risks within their areas of accountability
+
+1. Apply case-level risk management framework to address AI-specific risks across the end-to-end AI lifecycle
+
+
+This course addresses the following Technical Skills and Competencies (TSCs) and proficiency level:
+Basic - Generative AI Regulatory, Legal, and Risk Management Compliance (SFW-BAS-0010-0.0)
 
 ## [Executive Certificate in AI-Led Enterprise Transformation (Classroom and Synchronous E-Learning)](https://www.ntu.edu.sg/pace/for-individuals/professional-certificates/executive-certificate-in-ai-led-enterprise-transformation)
 

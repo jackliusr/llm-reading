@@ -30,6 +30,7 @@ harness engineering: self-improvement, self-evolving,  domain specific for a tar
 |[Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops](https://arxiv.org/abs/2607.07663)|6 Sep 2026|
 |[AI4AI Survey: From Long-Horizon Agents to Recursive Self-Improvement—Definitions, Reliable Horizons, and Open Problems](https://www.preprints.org/manuscript/202608.2108)|2026-08-28|
 |[Self-Harness: Harnesses That Improve Themselves](https://arxiv.org/abs/2606.09498)|2026-08-20|
+|[From Accuracy to Auditability: A Survey of Determinism in Financial AI Systems](https://arxiv.org/html/2605.23955v3)|2026-08-20|
 |[A Domain-Specific Harness for End-to-End Automation of Optimization Research](https://arxiv.org/abs/2608.07407)|7 Aug 2026|
 |[HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry](https://arxiv.org/abs/2606.14249)|2026-07-23|
 |[Effective Strategies for Asynchronous Software Engineering Agents](https://arxiv.org/html/2603.21489v2)|2026-07-08|
@@ -58,6 +59,7 @@ harness engineering: self-improvement, self-evolving,  domain specific for a tar
 |[A Comprehensive Survey of Self-Evolving AI Agents: A New Paradigm Bridging Foundation Models and Lifelong Agentic Systems](https://arxiv.org/abs/2508.07407)|2025-08-31|
 |[A Survey on AgentOps: Categorization, Challenges, and Future Directions](https://arxiv.org/html/2508.02121v1)|2025-08-04|
 |[Towards Agentic RAG with Deep Reasoning:A Survey of RAG-Reasoning Systems in LLMs](https://arxiv.org/pdf/2507.09477) |2025-07-16|
+|[LLMs for Explainable AI: A Comprehensive Survey](https://arxiv.org/html/2504.00125v1)|2025-03-31|
 |[AI Safety in Generative AI Large Language Models: A Survey](https://arxiv.org/html/2407.18369v1)|2024-07-06|
 | [Retrieval-Augmented Generation for Large Language Models: A Survey](https://arxiv.org/html/2312.10997v5) |2024-03-27|
 | [Agent Design Pattern Catalogue: A Collection of Architectural Patterns for Foundation Model based Agents](https://arxiv.org/abs/2405.10467) | 2024-11-06 |
