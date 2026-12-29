@@ -12,6 +12,7 @@ harness engineering: self-improvement, self-evolving,  domain specific for a tar
 
 |  Survey |   Date |
 | ---     | ----    |
+|[AgentMesh: Toward Redundancy- and Barrier-Free Dataflow in Multi-Agent Systems](https://dl.acm.org/doi/10.1145/3828523.3857023)|14 November 2026 |
 |[Letting Models Manage Their Own Context: Where We Stand](https://arxiv.org/abs/2611.34147)|2026-11-25|
 |[Task-Specific Agent Memory For Continual Learning](https://arxiv.org/abs/2609.29144)|2026-11-20|
 |[One Frozen Simulator Is Not Enough: Simulator Collapse in Multi-Agent RL](https://arxiv.org/html/2608.12253v3)|17 Nov 2026|
